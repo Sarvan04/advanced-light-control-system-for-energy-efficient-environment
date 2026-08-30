@@ -1,1 +1,0 @@
-# advanced-light-control-system-for-energy-efficient-environment
